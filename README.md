@@ -14,3 +14,30 @@
 <p>Methods exposed to JavaScript through <code>WindowsBridge</code>:</p>
 <ul><li><code>Alert(message)</code>: displays a Windows alert dialog titled <code>IsaHtaEdge</code>.</li><li><code>Run(command)</code>: launches a command, program, or file through the Windows shell.</li></ul>
 <p><br></p>
+# <<SITE:IMPORT>> Tag
+Use `<SITE:IMPORT>` inside an `.ihe` file to launch or embed an external website directly inside IsaHtaEdge using the Microsoft Edge WebView2 runtime.
+
+```HTML
+<SITE:IMPORT
+    url="https://example.com/"
+    title="My Imported Site"
+    mode="navigate"
+    zoom="1.0"
+    maximized="false"
+    fullscreen="false"
+    useragent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) IsaHtaEdge/1.0" />
+```
+### Supported Attributes
+`url` / `src` / `href`: Target `http` or `https` address to load.
+
+`title` / `caption`: Overrides the window title bar text.
+
+`mode`: Chooses between `navigate` (opens the external site directly in its native origin, default) and `iframe` (embeds the site inside a full-bleed `<iframe>` while keeping local folder access via `https://app.local/`.
+
+`zoom`: Sets the initial WebView2 zoom level (for example, `1.0`, `1.2`, or `120%`).
+
+`maximized`: Opens the window maximized when set to `true` (`1` or `yes`).
+
+`fullscreen`: Opens the window borderless and maximized when set to `true` (`1` or `yes`).
+
+`useragent` / `ua`: Sets a custom `User-Agent` string on WebView2 settings for the session.
