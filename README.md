@@ -23,6 +23,7 @@
     useragent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) IsaHtaEdge/1.0" /&gt;
 </pre><h3>Supported Attributes</h3><ul><li><b><code>url</code> / <code>src</code> / <code>href</code>:</b> Target <code>http</code> or <code>https</code> address to load.</li><li><b><code>title</code> / <code>caption</code>:</b> Overrides the window title bar text.</li><li><b><code>mode</code>:</b> Chooses between <code>navigate</code> (opens the external site directly in its native origin, default) and <code>iframe</code> (embeds the site inside a full-bleed <code>&lt;iframe&gt;</code> while keeping local folder access via <code>[https://app.local/](https://app.local/)</code>).</li><li><b><code>zoom</code>:</b> Sets the initial WebView2 zoom level (for example, <code>1.0</code>, <code>1.2</code>, or <code>120%</code>).</li><li><b><code>maximized</code>:</b> Opens the window maximized when set to <code>true</code> (<code>1</code> or <code>yes</code>).</li><li><b><code>fullscreen</code>:</b> Opens the window borderless and maximized when set to <code>true</code> (<code>1</code> or <code>yes</code>).</li><li><b><code>useragent</code> / <code>ua</code>:</b> Sets a custom <code>User-Agent</code> string in WebView2 settings for the session.</li></ul>
 <h2>Polyglot Script Execution (<code>&lt;script=...&gt;</code> &amp; <code>WindowsBridge</code>)</h2>
+<p><strong>IN IH3:</strong></p>
 <p>
   <strong>IsaHtaEdge</strong> now supports a core <strong>15-language</strong> execution engine inside
   <code>.ihe</code> files. Scripts can run automatically on load using <code>&lt;script=language&gt;</code> tags
@@ -51,7 +52,7 @@ SELECT @@SERVERNAME AS ServerName, DB_NAME() AS CurrentDb;
 &lt;script=sql engine="sqlite" db=":memory:" keepopen="true"&gt;
 SELECT 'SQLite OK' AS status, sqlite_version() AS version;
 &lt;/script&gt;</code></pre>
-
+<p><</p>
 <h3>Supported Attributes</h3>
 <table>
   <thead>
